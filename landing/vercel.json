@@ -18,7 +18,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-hsXa77ynVXKR2y18CSAxsEQIGqMBVWX5yGUg/qdzLQc='; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+          "value": "default-src 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-0rlkSHIiaCpmWhgQern5eg7/sVsdr39+VAQXBmtYFFU=' 'sha256-hsXa77ynVXKR2y18CSAxsEQIGqMBVWX5yGUg/qdzLQc='; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
         },
         {
           "key": "Referrer-Policy",

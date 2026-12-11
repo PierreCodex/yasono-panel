@@ -1707,3 +1707,171 @@ details summary::-webkit-details-marker {
     padding-inline: 18px;
   }
 }
+
+/* Mejoras de la vista móvil (2026-12-11) */
+.app-image {
+  width: auto;
+  height: 48px;
+  max-width: 96px;
+  object-fit: contain;
+}
+.flow-mobile {
+  display: none;
+}
+.faq-item {
+  padding: 0;
+}
+.faq-question {
+  display: block;
+  padding: 20px 24px;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.faq-answer {
+  margin: 0;
+  padding: 0 24px 20px;
+}
+.verification-title {
+  display: block;
+  min-height: 44px;
+  padding-block: 12px;
+  box-sizing: border-box;
+}
+.verification-hashes {
+  word-break: break-all;
+}
+.footer-link {
+  display: inline-block;
+  padding-block: 13px;
+}
+.brand {
+  min-height: 44px;
+}
+.header-download {
+  min-height: 44px;
+  box-sizing: border-box;
+}
+@media (max-width: 767px) {
+  /* Encabezado en una sola fila: marca y «Descargar APK». Las secciones se recorren bajando. */
+  .header-inner {
+    flex-wrap: nowrap;
+    min-height: 64px;
+    padding-block: 10px;
+  }
+  .header-link {
+    display: none;
+  }
+  .apps-inner {
+    gap: 14px 24px;
+  }
+  .apps-label {
+    flex-basis: 100%;
+    text-align: center;
+  }
+  /* En celular, el flujo vertical de Codex; en escritorio, el horizontal. */
+  .flow-desktop {
+    display: none;
+  }
+  .flow-mobile {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+@media (max-width: 420px) {
+  .faq-item {
+    padding-inline: 0;
+  }
+  .faq-question {
+    padding-inline: 18px;
+  }
+  .faq-answer {
+    padding-inline: 18px;
+  }
+}
+
+/* Menú de hamburguesa en celular, sin JavaScript (<details>) */
+.mobile-menu {
+  display: none;
+}
+@media (max-width: 767px) {
+  .header-inner {
+    position: relative;
+  }
+  .brand {
+    margin-right: auto;
+  }
+  .mobile-menu {
+    display: block;
+    order: 3;
+  }
+  .header-nav {
+    order: 2;
+  }
+  .mobile-menu-button {
+    list-style: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    cursor: pointer;
+  }
+  .mobile-menu-button::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-menu-button:focus-visible {
+    outline: 2px solid #b4f05a;
+    outline-offset: 2px;
+  }
+  .mobile-menu .icon-close,
+  .mobile-menu[open] .icon-open {
+    display: none;
+  }
+  .mobile-menu[open] .icon-close {
+    display: block;
+  }
+  .mobile-menu-panel {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+    border-radius: 18px;
+    background: #072715;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  }
+  .mobile-menu-link {
+    display: block;
+    padding: 14px 16px;
+    border-radius: 12px;
+    color: #e7f3ea;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+  }
+  .mobile-menu-link:hover,
+  .mobile-menu-link:focus-visible {
+    background: rgba(180, 240, 90, 0.12);
+    color: #b4f05a;
+    outline: none;
+  }
+}
+@media (max-width: 360px) {
+  .header-download {
+    font-size: 0;
+    gap: 0;
+    padding-inline: 12px;
+  }
+  .header-download .android-icon {
+    margin: 0;
+  }
+}
