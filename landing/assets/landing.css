@@ -1715,11 +1715,8 @@ details summary::-webkit-details-marker {
   max-width: 96px;
   object-fit: contain;
 }
-.flow-hint {
+.flow-mobile {
   display: none;
-}
-.flow-scroll {
-  border-radius: 28px;
 }
 .faq-item {
   padding: 0;
@@ -1771,22 +1768,14 @@ details summary::-webkit-details-marker {
     flex-basis: 100%;
     text-align: center;
   }
-  /* El flujo se ve legible y se desliza de lado. */
-  .flow-hint {
+  /* En celular, el flujo vertical de Codex; en escritorio, el horizontal. */
+  .flow-desktop {
+    display: none;
+  }
+  .flow-mobile {
     display: block;
-    margin: 0;
-    font-size: 14px;
-    font-weight: 700;
-    color: #15803d;
-  }
-  .flow-scroll {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scroll-snap-type: x proximity;
-  }
-  .flow-scroll .flow-frame {
-    width: 820px;
-    max-width: none;
+    width: 100%;
+    height: auto;
   }
 }
 @media (max-width: 420px) {
