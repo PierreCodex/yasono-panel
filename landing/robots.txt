@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /referencia/
 
-Sitemap: https://yasono-landing.vercel.app/sitemap.xml
+Sitemap: https://yasono.vercel.app/sitemap.xml

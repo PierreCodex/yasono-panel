@@ -1707,3 +1707,96 @@ details summary::-webkit-details-marker {
     padding-inline: 18px;
   }
 }
+
+/* Mejoras de la vista móvil (2026-12-11) */
+.app-image {
+  width: auto;
+  height: 48px;
+  max-width: 96px;
+  object-fit: contain;
+}
+.flow-hint {
+  display: none;
+}
+.flow-scroll {
+  border-radius: 28px;
+}
+.faq-item {
+  padding: 0;
+}
+.faq-question {
+  display: block;
+  padding: 20px 24px;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.faq-answer {
+  margin: 0;
+  padding: 0 24px 20px;
+}
+.verification-title {
+  display: block;
+  min-height: 44px;
+  padding-block: 12px;
+  box-sizing: border-box;
+}
+.verification-hashes {
+  word-break: break-all;
+}
+.footer-link {
+  display: inline-block;
+  padding-block: 13px;
+}
+.brand {
+  min-height: 44px;
+}
+.header-download {
+  min-height: 44px;
+  box-sizing: border-box;
+}
+@media (max-width: 767px) {
+  /* Encabezado en una sola fila: marca y «Descargar APK». Las secciones se recorren bajando. */
+  .header-inner {
+    flex-wrap: nowrap;
+    min-height: 64px;
+    padding-block: 10px;
+  }
+  .header-link {
+    display: none;
+  }
+  .apps-inner {
+    gap: 14px 24px;
+  }
+  .apps-label {
+    flex-basis: 100%;
+    text-align: center;
+  }
+  /* El flujo se ve legible y se desliza de lado. */
+  .flow-hint {
+    display: block;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #15803d;
+  }
+  .flow-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+  }
+  .flow-scroll .flow-frame {
+    width: 820px;
+    max-width: none;
+  }
+}
+@media (max-width: 420px) {
+  .faq-item {
+    padding-inline: 0;
+  }
+  .faq-question {
+    padding-inline: 18px;
+  }
+  .faq-answer {
+    padding-inline: 18px;
+  }
+}
