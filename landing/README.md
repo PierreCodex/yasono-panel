@@ -26,3 +26,7 @@ Abre `http://127.0.0.1:4173`. El servidor admite las rutas limpias `/terminos`, 
 - La marca de Google Play usa la versión horizontal oficial para fondo oscuro y el estado «Próximamente en». Al publicar la app, sustitúyelos por la insignia oficial enlazada a la ficha. [Guía de Google Play](https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/)
 - El robot se obtuvo de Android Developers y la atribución aparece en el pie. [Guía de marca de Android](https://developer.android.com/distribute/marketing-tools/brand-guidelines)
 - El SVG del viaje de un Yape está insertado en `index.html`. Si editas su bloque `<style>`, actualiza en `vercel.json` la huella SHA-256 de todo el contenido de ese bloque, incluidos sus espacios y saltos de línea.
+
+## Descarga directa del APK
+
+Los botones «Descargar APK» apuntan a `https://github.com/PierreCodex/yasono-descarga/releases/latest/download/yasono.apk`. Ese enlace siempre baja el archivo `yasono.apk` del último Release, así que **cada Release debe incluir el APK con ese nombre fijo**, además del archivo con la versión (`yasono-X.Y.Z-N.apk`). Si un Release no lo trae, el botón da error 404.
