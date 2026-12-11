@@ -1,0 +1,269 @@
+body {
+  margin: 0;
+  background: #f6faf3;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+a {
+  color: #15803d;
+}
+a:hover {
+  color: #0b3d21;
+}
+:focus-visible {
+  outline: 2px solid #15803d;
+  outline-offset: 4px;
+}
+header :focus-visible,
+footer :focus-visible {
+  outline-color: #b4f05a;
+}
+
+.legal-page {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  color: #10241a;
+  background: #f6faf3;
+  width: 100%;
+}
+
+.legal-header {
+  background: #0b3d21;
+  padding: 0 24px;
+}
+
+.legal-header-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.legal-brand {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 22px;
+}
+
+.legal-back {
+  color: #d7ebdd;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.legal-main {
+  padding: 56px 24px 80px;
+}
+
+.legal-article {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.legal-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legal-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: #15803d;
+  letter-spacing: 0.08em;
+}
+
+.legal-title {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.legal-updated {
+  color: #4b5e52;
+  font-size: 15px;
+}
+
+.legal-highlight {
+  background: #e8f7da;
+  border-radius: 20px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-highlight-title {
+  font-size: 17px;
+}
+
+.legal-text {
+  color: #2f4637;
+}
+
+.legal-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-subtitle {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.legal-paragraph {
+  margin: 0;
+  color: #2f4637;
+}
+
+.legal-footer {
+  padding: 28px 24px;
+  background: #072715;
+}
+
+.legal-links {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.legal-link {
+  color: #a9c7b3;
+  text-decoration: none;
+}
+
+.legal-lede {
+  margin: 0;
+  color: #2f4637;
+  font-size: 18px;
+}
+
+.legal-instructions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.legal-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 14px;
+}
+
+.legal-step {
+  background: #ffffff;
+  border: 1px solid #e3ece2;
+  border-radius: 20px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-step-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: #15803d;
+}
+
+.legal-step-title {
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.legal-step-copy {
+  color: #4b5e52;
+}
+
+.legal-whatsapp {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0b3d21;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 16px;
+  padding: 14px 22px;
+  border-radius: 14px;
+}
+
+.legal-list-tight {
+  margin: 0;
+  padding-left: 22px;
+  color: #2f4637;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legal-list {
+  margin: 0;
+  padding-left: 22px;
+  color: #2f4637;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 14px;
+}
+
+.legal-price {
+  background: #ffffff;
+  border: 1px solid #e3ece2;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.legal-period {
+  color: #4b5e52;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.legal-amount {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.legal-paragraph,
+.legal-list,
+.legal-list-tight {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .legal-title {
+    font-size: clamp(31px, 8vw, 44px);
+  }
+  .legal-main {
+    padding-block: 40px 56px;
+  }
+}
