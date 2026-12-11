@@ -277,10 +277,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.]]></licencia-fuente>
       <rect class="pulso" x="636" y="256" width="233" height="106" rx="23" fill="none" stroke="#B4F05A" stroke-width="6"/>
       <g class="aviso">
         <rect x="641" y="261" width="223" height="96" rx="18" fill="#F5FAF2"/>
-        <circle cx="685" cy="309" r="27" fill="#7047B7"/>
-        <text x="685" y="317" text-anchor="middle" font-size="24" class="fuerte">S/</text>
-        <text x="723" y="298" font-size="31" class="oscuro fuerte">Yape</text>
-        <text x="723" y="332" font-size="32" class="oscuro fuerte">S/ 25.50</text>
+        <circle cx="681" cy="309" r="27" fill="#7047B7"/>
+        <text x="681" y="317" text-anchor="middle" font-size="24" class="fuerte">S/</text>
+        <text x="719" y="298" font-size="31" class="oscuro fuerte">Yape</text>
+        <text x="719" y="332" font-size="29" class="oscuro fuerte">S/ 25.50</text>
       </g>
       <path class="destello" d="M838 247q28 0 28-26 0 26 25 26-25 0-25 27 0-27-28-27Z" fill="#B4F05A"/>
       <path d="M641 379h222" stroke="#729D7D" stroke-width="2"/>
