@@ -17,7 +17,7 @@ Abre `http://127.0.0.1:4173`. El servidor admite las rutas limpias `/terminos`, 
 1. En Vercel, crea un proyecto nuevo e importa `PierreCodex/yasono-panel`.
 2. Define **Root Directory** en `landing` y **Framework Preset** en **Other**. Deja vacíos los comandos de instalación y build. `landing/vercel.json` fija la salida estática, las rutas limpias y las cabeceras.
 3. Usa `main` como rama de producción. El proyecto se llama `yasono` y se publica en `yasono.vercel.app`. Si Vercel asigna otro dominio o se agrega un dominio propio, actualiza las URLs canónicas y de Open Graph de las seis páginas, `robots.txt` y `sitemap.xml` con el dominio definitivo.
-4. Comprueba el APK y las cinco rutas legales desde el dominio de producción. El botón de descarga apunta al Release más reciente de `PierreCodex/yasono-descarga`. La ficha del APK muestra 1.0.1 (6), 80 MB y 19 dic 2026. Los botones descargan directo `releases/latest/download/yasono.apk`, que siempre es el último Release.
+4. Comprueba el APK y las cinco rutas legales desde el dominio de producción. El botón de descarga apunta al Release más reciente de `PierreCodex/yasono-descarga`. La ficha del APK muestra 1.0.2 (7), 80 MB y 23 dic 2026. Los botones descargan directo `releases/latest/download/yasono.apk`, que siempre es el último Release.
 
 ## Antes de publicar
 
